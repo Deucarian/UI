@@ -1,8 +1,8 @@
-# Deucarian UI
+# KernKit UI
 
 ## What this is
 
-Deucarian UI provides reusable runtime UI presentation primitives for Deucarian Unity projects. It owns shared screen-space UI layering and transient overlays alongside UI motion, glass panel application, icon swap behavior, icon button layout, control island geometry, icon button interaction state, and lightweight scrubber chrome.
+KernKit UI provides reusable runtime UI presentation primitives for KernKits for Unity projects. It owns shared screen-space UI layering and transient overlays alongside UI motion, glass panel application, icon swap behavior, icon button layout, control island geometry, icon button interaction state, and lightweight scrubber chrome.
 
 Package ID: `com.deucarian.ui`
 
@@ -12,7 +12,7 @@ Current package version: `0.6.1`.
 
 - You need shared UI Toolkit or uGUI presentation primitives without adopting an app-specific UI shell.
 - You want consistent control island, icon button, scrubber, glass, and motion styling.
-- You need reusable runtime helpers that can pair with Deucarian Theming while staying independent from UI Binding or UI Flow.
+- You need reusable runtime helpers that can pair with KernKit Theming while staying independent from UI Binding or UI Flow.
 
 ## When not to use it
 
@@ -66,7 +66,7 @@ Requires Unity `2022.3` or newer.
 
 ## 60-second quick start
 
-1. Install the package through Unity Package Manager or the Deucarian Package Installer.
+1. Install the package through Unity Package Manager or KernKit Package Installer.
 2. Import the `Frosted Control Island` sample.
 3. Assign `DeucarianFrostedControlIslandPreset` to your app-level adapter or copy the values into your own control island setup.
 4. Use the runtime style helpers from your own UI Toolkit or uGUI code.
@@ -91,7 +91,7 @@ public static class UiIslandSetup
 
 ## Runtime layering contract
 
-`com.deucarian.ui` is the single authority for Deucarian screen-space UI
+`com.deucarian.ui` is the single authority for KernKit screen-space UI
 ordering. Consumers choose a semantic role and let the package assign both the
 canonical PanelSettings and the concrete sorting depth:
 
@@ -156,8 +156,8 @@ only exact Runtime-relative C# files and suppresses only non-UI
 - `DeucarianAnimatedIconButton`: interruptible UI Toolkit icon-button state animation that changes logical interactivity immediately.
 - `DeucarianAnimatedScrubber`: interruptible UI Toolkit scrubber state animation that changes logical interactivity immediately.
 - `DeucarianIconSwap`: reversible single-slot two-icon crossfade helper for UI Toolkit buttons.
-- `DeucarianUIToolkitGlassPanel`: applies Deucarian frosted glass style to UI Toolkit panels.
-- `DeucarianUGUIGlassPanel`: applies Deucarian frosted glass style to uGUI images/graphics.
+- `DeucarianUIToolkitGlassPanel`: applies the KernKits frosted glass style to UI Toolkit panels.
+- `DeucarianUGUIGlassPanel`: applies the KernKits frosted glass style to uGUI images/graphics.
 - `DeucarianControlIslandStyle`: reusable compact control island, icon button, and scrubber geometry application.
 - `DeucarianControlIslandVisualStyle`: complete package-owned control-island composition for layout, glass chrome, semantic theme states, scrubbers, and centered overlay icons.
 - `DeucarianMorphingMenu`, `DeucarianMorphingMenuLayout`, and `DeucarianMorphingMenuIcon`: complete package-owned top-right menu scaffold with Settings or Information collapsed glyphs, configurable live right-inset placement, responsive glass chrome, motion, visibility/picking behavior, theme presentation, and consumer-neutral body/input hooks. Existing callers retain the Settings glyph and edge-aligned placement by default.
@@ -178,7 +178,7 @@ only exact Runtime-relative C# files and suppresses only non-UI
 Works with:
 
 - `com.deucarian.common` for shared runtime primitives.
-- `com.deucarian.theming` for Deucarian theme/style concepts.
+- `com.deucarian.theming` for KernKit Theming concepts.
 - Unity UI Toolkit and uGUI.
 
 Optional integrations:
