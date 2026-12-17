@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.ui",
-  "displayName": "Deucarian UI",
+  "displayName": "KernKit UI",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [
     "ui-presentation-primitives",

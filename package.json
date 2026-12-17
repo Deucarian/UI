@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.ui",
   "version": "0.6.1",
-  "displayName": "Deucarian UI",
-  "description": "Reusable Deucarian UI layering, transient overlays, viewer menu composition, motion, glass, icon, control island, and UI Toolkit/uGUI presentation primitives.",
+  "displayName": "KernKit UI",
+  "description": "Reusable KernKit UI layering, transient overlays, viewer menu composition, motion, glass, icon, control island, and UI Toolkit/uGUI presentation primitives.",
   "unity": "2022.3",
   "author": {
     "name": "Deucarian"
@@ -12,7 +12,7 @@
     "url": "git+https://github.com/Deucarian/UI.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "ui",
     "motion",
     "glass",
@@ -29,7 +29,7 @@
   "samples": [
     {
       "displayName": "Frosted Control Island",
-      "description": "Preset and starting scene for a frosted Deucarian control island.",
+      "description": "Preset and starting scene for a frosted KernKit UI control island.",
       "path": "Samples~/Frosted Control Island"
     }
   ]
